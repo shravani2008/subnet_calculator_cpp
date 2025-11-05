@@ -43,15 +43,22 @@ It allows users to input an IP address with a prefix (CIDR format) and calculate
 
 4.Example output:
 IP Address: 192.168.1.10
+
 IP Binary:  11000000 10101000 00000001 00001010
+
 Subnet Mask: 255.255.255.0 (/24)
+
 Mask Binary: 11111111 11111111 11111111 00000000
+
 Network: 192.168.1.0
+
 Broadcast: 192.168.1.255
+
 First Host: 192.168.1.1
+
 Last Host:  192.168.1.254
+
 Usable Hosts: 254
----------------------------
 
 
 📚 Learning Outcome
